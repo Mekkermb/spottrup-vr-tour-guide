@@ -119,54 +119,6 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
---- !u!1 &1618354255
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1618354256}
-  - component: {fileID: 1618354257}
-  m_Layer: 0
-  m_Name: Gaard
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1618354256
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1618354255}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 1, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: -1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 180}
---- !u!114 &1618354257
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1618354255}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a1f9fa0da814f004e991ccaba32d598f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: GsplatLod::GsplatLod.LodStreamingDriver
-  UsstPath: lod/Gaard/Gaard.usst
-  Config: {fileID: 11400000, guid: ae59ed3439ab56740a213e50f3a4614a, type: 2}
-  SplatShader: {fileID: 4800000, guid: 5757546e677e6e6448673720186ae2cc, type: 3}
-  GammaToLinear: 1
 --- !u!1 &1803223309
 GameObject:
   m_ObjectHideFlags: 0
@@ -302,6 +254,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 849089021347403572, guid: ccfcf2df502ec9b4b98f8e1b64f59f5c, type: 3}
+      propertyPath: m_ClearFlags
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 849089021347403572, guid: ccfcf2df502ec9b4b98f8e1b64f59f5c, type: 3}
+      propertyPath: m_BackGroundColor.b
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 849089021347403572, guid: ccfcf2df502ec9b4b98f8e1b64f59f5c, type: 3}
+      propertyPath: m_BackGroundColor.g
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 849089021347403572, guid: ccfcf2df502ec9b4b98f8e1b64f59f5c, type: 3}
+      propertyPath: m_BackGroundColor.r
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6268609194463364706, guid: ccfcf2df502ec9b4b98f8e1b64f59f5c, type: 3}
       propertyPath: m_Name
       value: XR Origin
@@ -351,10 +319,67 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: ccfcf2df502ec9b4b98f8e1b64f59f5c, type: 3}
+--- !u!1001 &5007792310760046995
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 4021754642242310652, guid: e24f798d646e2f344ba8c3013877190f, type: 3}
+      propertyPath: m_Name
+      value: Gaard
+      objectReference: {fileID: 0}
+    - target: {fileID: 5180588360323260764, guid: e24f798d646e2f344ba8c3013877190f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5180588360323260764, guid: e24f798d646e2f344ba8c3013877190f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5180588360323260764, guid: e24f798d646e2f344ba8c3013877190f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5180588360323260764, guid: e24f798d646e2f344ba8c3013877190f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5180588360323260764, guid: e24f798d646e2f344ba8c3013877190f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5180588360323260764, guid: e24f798d646e2f344ba8c3013877190f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5180588360323260764, guid: e24f798d646e2f344ba8c3013877190f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5180588360323260764, guid: e24f798d646e2f344ba8c3013877190f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5180588360323260764, guid: e24f798d646e2f344ba8c3013877190f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5180588360323260764, guid: e24f798d646e2f344ba8c3013877190f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: e24f798d646e2f344ba8c3013877190f, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
   - {fileID: 1803223311}
   - {fileID: 1934653805}
-  - {fileID: 1618354256}
+  - {fileID: 5007792310760046995}
