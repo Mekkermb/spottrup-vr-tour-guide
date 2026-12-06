@@ -1,0 +1,35 @@
+{
+  "generatedAt": "2026-12-06T12:26:08Z",
+  "generator": {
+    "sparkLibCommit": "750812dcc15f3a7444765bf43af4942133fa3bcc",
+    "tool": "build-lod-unity",
+    "version": "0.1.0"
+  },
+  "params": {
+    "chunkSplats": 65536,
+    "coordPreset": "identity",
+    "lodBase": 1.75,
+    "lodMethod": "bhatt",
+    "maxSh": 0,
+    "regionSplats": 8192
+  },
+  "source": "Z:/All splats/Extracted/VID_20181002_023811_00_004/output/Gaard.ply",
+  "stats": {
+    "backboneSplats": 3938,
+    "chunkCount": 107,
+    "inputSplats": 4998135,
+    "interiorNodes": 1963546,
+    "leafSplats": 4998135,
+    "maxDirectLeaves": 16,
+    "maxInteriorChildren": 13,
+    "quantization": {
+      "rotationMaxErrorDeg": 0.07912936061620712,
+      "scaleMaxRelError": 1.0,
+      "scaleMeanRelError": 0.011056741931471839
+    },
+    "totalSplats": 6961681,
+    "treeDepth": 47,
+    "uscTotalBytes": 222773792,
+    "usstBytes": 78543616
+  }
+}
