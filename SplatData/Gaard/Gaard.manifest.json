@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T12:26:08Z",
+  "generatedAt": "2026-12-07T13:06:19Z",
   "generator": {
     "sparkLibCommit": "750812dcc15f3a7444765bf43af4942133fa3bcc",
     "tool": "build-lod-unity",
@@ -7,7 +7,7 @@
   },
   "params": {
     "chunkSplats": 65536,
-    "coordPreset": "identity",
+    "coordPreset": "flip-z",
     "lodBase": 1.75,
     "lodMethod": "bhatt",
     "maxSh": 0,
