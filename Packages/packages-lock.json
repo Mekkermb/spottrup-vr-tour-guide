@@ -11,7 +11,7 @@
       "hash": "308a6b74922899a4bb4643b59e54ee872ddcc4d0"
     },
     "com.gsplat.lod": {
-      "version": "https://github.com/Mekkermb/mobile-xr-3dgs.git?path=/Packages/com.gsplat.lod#v0.1.0-unity64fix",
+      "version": "https://github.com/Mekkermb/mobile-xr-3dgs.git?path=/Packages/com.gsplat.lod#v0.1.0-apk-copy",
       "depth": 0,
       "source": "git",
       "dependencies": {
@@ -19,7 +19,7 @@
         "com.unity.collections": "2.4.3",
         "com.unity.mathematics": "1.3.2"
       },
-      "hash": "c8d435a9d363fe411cb7b17d31e653eb57d4a494"
+      "hash": "5cbfab0c18c8c8525e91ce48afd958b87005a068"
     },
     "com.netpyoung.webp": {
       "version": "0.3.22",
