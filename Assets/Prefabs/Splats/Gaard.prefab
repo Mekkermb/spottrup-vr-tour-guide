@@ -30,6 +30,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 6640851641463409722}
+  - {fileID: 275940052357261113}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &5104258067345682684
@@ -59,7 +60,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0.36650118, y: -0, z: 0.9304176, w: 0}
   m_LocalPosition: {x: -2.11, y: 1.79, z: 7.86}
-  m_LocalScale: {x: 1, y: 1, z: -1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 5180588360323260764}
@@ -80,3 +81,65 @@ MonoBehaviour:
   Config: {fileID: 11400000, guid: ae59ed3439ab56740a213e50f3a4614a, type: 2}
   SplatShader: {fileID: 4800000, guid: 5757546e677e6e6448673720186ae2cc, type: 3}
   GammaToLinear: 1
+--- !u!1 &7623161224386544894
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 275940052357261113}
+  - component: {fileID: 4485357211450500051}
+  m_Layer: 0
+  m_Name: GaardPreview
+  m_TagString: EditorOnly
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &275940052357261113
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7623161224386544894}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.36650118, y: 0, z: 0.9304176, w: 0}
+  m_LocalPosition: {x: -2.11, y: 1.79, z: 7.86}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5180588360323260764}
+  m_LocalEulerAnglesHint: {x: 0, y: 43, z: 180}
+--- !u!114 &4485357211450500051
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7623161224386544894}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ce0eaa90dbf24670a230447dc3ec09f2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Gsplat::Gsplat.GsplatRenderer
+  GsplatAsset: {fileID: 4599839170941234424, guid: 435e71e699990494983efa7f8cfea027, type: 3}
+  SHDegree: 3
+  RenderOrder: 0
+  Brightness: 1
+  SplatDownscaleFactor: 0
+  GammaToLinear: 1
+  m_gammaToLinearDefaultApplied: 1
+  AsyncUpload: 0
+  RenderBeforeUploadComplete: 1
+  CutoutsUpdateBounds: 1
+  DeformationSource: 0
+  m_legacyRelightingEnabled: 0
+  m_legacyRelightingProxy: {fileID: 0}
+  m_legacyRelightingSource: {fileID: 0}
+  SortMode: 0
+  SortRefreshRate: 1
+  CutoutsRefreshRate: 1
+  m_assetGuid: 435e71e699990494983efa7f8cfea027
