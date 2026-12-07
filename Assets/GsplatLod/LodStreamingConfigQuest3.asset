@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a0c70e6407657e45a9e8a175be531fd, type: 3}
+  m_Name: LodStreamingConfigQuest3
+  m_EditorClassIdentifier: GsplatLod::GsplatLod.LodStreamingConfig
+  BudgetSplats: 1000000
+  LodTargetPixelSize: 1.5
+  DistanceFalloffPower: 1
+  OutOfFrustumFactor: 0.1
+  FoveaInnerDegrees: 25
+  FoveaOuterDegrees: 70
+  PeripheryFactor: 0.35
+  PoolPages: 0
+  MaxUploadBytesPerFrame: 4194304
+  MaxOrderUploadBytesPerFrame: 1048576
+  MaxConcurrentLoads: 4
+  SliceMoveThresholdMeters: 0.1
+  SliceRotateThresholdDegrees: 5
+  SliceMinIntervalFrames: 3
+  PrefetchEnabled: 1
+  ResidencyRebuildIntervalFrames: 10
+  FileHandleCacheSize: 8
+  MeasureSliceSync: 0
+  StatsLogIntervalSeconds: 0
+  FoveatedRenderingLevel: 1
+  EyeResolutionScale: 1
+  KernelAlphaCutoff: 0.003921569
+  MinPixelRadius: 1
+  SortMoveThresholdMeters: 0.05
+  SortRotateThresholdDegrees: 2
