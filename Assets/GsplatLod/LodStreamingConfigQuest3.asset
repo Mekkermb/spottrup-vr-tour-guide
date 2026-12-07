@@ -12,28 +12,28 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0a0c70e6407657e45a9e8a175be531fd, type: 3}
   m_Name: LodStreamingConfigQuest3
   m_EditorClassIdentifier: GsplatLod::GsplatLod.LodStreamingConfig
-  BudgetSplats: 1000000
+  BudgetSplats: 500000
   LodTargetPixelSize: 1.5
   DistanceFalloffPower: 1
-  OutOfFrustumFactor: 0.1
+  OutOfFrustumFactor: 0.6
   FoveaInnerDegrees: 25
-  FoveaOuterDegrees: 70
-  PeripheryFactor: 0.35
+  FoveaOuterDegrees: 90
+  PeripheryFactor: 0.7
   PoolPages: 0
-  MaxUploadBytesPerFrame: 4194304
-  MaxOrderUploadBytesPerFrame: 1048576
-  MaxConcurrentLoads: 4
-  SliceMoveThresholdMeters: 0.1
-  SliceRotateThresholdDegrees: 5
-  SliceMinIntervalFrames: 3
+  MaxUploadBytesPerFrame: 8388608
+  MaxOrderUploadBytesPerFrame: 2097152
+  MaxConcurrentLoads: 8
+  SliceMoveThresholdMeters: 0.05
+  SliceRotateThresholdDegrees: 3
+  SliceMinIntervalFrames: 2
   PrefetchEnabled: 1
-  ResidencyRebuildIntervalFrames: 10
+  ResidencyRebuildIntervalFrames: 2
   FileHandleCacheSize: 8
   MeasureSliceSync: 0
-  StatsLogIntervalSeconds: 0
-  FoveatedRenderingLevel: 1
+  StatsLogIntervalSeconds: 2
+  FoveatedRenderingLevel: 0
   EyeResolutionScale: 1
-  KernelAlphaCutoff: 0.003921569
-  MinPixelRadius: 1
+  KernelAlphaCutoff: 0.02
+  MinPixelRadius: 1.5
   SortMoveThresholdMeters: 0.05
   SortRotateThresholdDegrees: 2
