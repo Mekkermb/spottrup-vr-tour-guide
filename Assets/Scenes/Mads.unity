@@ -374,8 +374,28 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7623161224386544894, guid: e24f798d646e2f344ba8c3013877190f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5007792310760046997}
   m_SourcePrefab: {fileID: 100100000, guid: e24f798d646e2f344ba8c3013877190f, type: 3}
+--- !u!1 &5007792310760046996 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7623161224386544894, guid: e24f798d646e2f344ba8c3013877190f, type: 3}
+  m_PrefabInstance: {fileID: 5007792310760046995}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &5007792310760046997
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5007792310760046996}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 032fcdde5f5413c46ae79242de373312, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SplatPreviewController
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
