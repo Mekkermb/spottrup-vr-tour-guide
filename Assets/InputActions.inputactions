@@ -21,7 +21,7 @@
                 {
                     "name": "",
                     "id": "e8eb1e72-bbbc-42fb-909c-f58b753d2c8e",
-                    "path": "<XRController>{LeftHand}/{Primary2DAxis}",
+                    "path": "<XRController>{RightHand}/{Primary2DAxis}",
                     "interactions": "Sector(directions=1)",
                     "processors": "",
                     "groups": ";XR",
@@ -125,6 +125,16 @@
                     "interactions": "",
                     "initialStateCheck": false,
                     "priority": 0
+                },
+                {
+                    "name": "Directional Input",
+                    "type": "Value",
+                    "id": "5fe614bc-f07f-4584-92d9-6229473767ff",
+                    "expectedControlType": "Vector2",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true,
+                    "priority": 0
                 }
             ],
             "bindings": [
@@ -147,6 +157,17 @@
                     "processors": "",
                     "groups": ";XR",
                     "action": "Activate",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "9d16a2ba-10d4-4dff-b827-77d6dcc9865b",
+                    "path": "<XRController>{RightHand}/{Primary2DAxis}",
+                    "interactions": "",
+                    "processors": "StickDeadzone",
+                    "groups": ";XR",
+                    "action": "Directional Input",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
