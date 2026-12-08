@@ -1,0 +1,35 @@
+{
+  "generatedAt": "2026-12-08T19:40:43Z",
+  "generator": {
+    "sparkLibCommit": "750812dcc15f3a7444765bf43af4942133fa3bcc",
+    "tool": "build-lod-unity",
+    "version": "0.1.0"
+  },
+  "params": {
+    "chunkSplats": 65536,
+    "coordPreset": "flip-z",
+    "lodBase": 1.75,
+    "lodMethod": "bhatt",
+    "maxSh": 0,
+    "regionSplats": 8192
+  },
+  "source": "Z:/All splats/Extracted/VID_20181002_031628_00_014_AudienceHall/output/AudienceHall.ply",
+  "stats": {
+    "backboneSplats": 6703,
+    "chunkCount": 99,
+    "inputSplats": 4836312,
+    "interiorNodes": 1598652,
+    "leafSplats": 4836312,
+    "maxDirectLeaves": 44,
+    "maxInteriorChildren": 2378,
+    "quantization": {
+      "rotationMaxErrorDeg": 0.07912936061620712,
+      "scaleMaxRelError": 1.0,
+      "scaleMeanRelError": 0.12013152160048211
+    },
+    "totalSplats": 6434964,
+    "treeDepth": 2469,
+    "uscTotalBytes": 205918848,
+    "usstBytes": 63947728
+  }
+}
