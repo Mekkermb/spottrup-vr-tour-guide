@@ -195,14 +195,14 @@ MonoBehaviour:
     manifestName: quest3s
     enabled: 1
   forceRemoveInternetPermission: 0
-  m_symmetricProjection: 0
+  m_symmetricProjection: 1
   systemSplashScreen: {fileID: 0}
   enableSystemKeyboard: 0
-  m_optimizeBufferDiscards: 0
+  m_optimizeBufferDiscards: 1
   lateLatchingMode: 0
   lateLatchingDebug: 0
-  optimizeMultiviewRenderRegions: 0
-  m_multiviewRenderRegionsOptimizationMode: 0
+  optimizeMultiviewRenderRegions: 1
+  m_multiviewRenderRegionsOptimizationMode: 2
   m_hasMigratedMultiviewRenderRegions: 1
   spacewarpMotionVectorTextureFormat: 0
 --- !u!114 &-7232820031011387405
@@ -239,7 +239,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6096094d69d82cc40947df806f66ab34, type: 3}
   m_Name: OpenXRCompositionLayersFeature Android
   m_EditorClassIdentifier: Unity.XR.OpenXR::UnityEngine.XR.OpenXR.Features.CompositionLayers.OpenXRCompositionLayersFeature
-  m_enabled: 1
+  m_enabled: 0
   nameUi: Composition Layers Support
   version: 1.0.0
   featureIdInternal: com.unity.openxr.feature.compositionlayers
@@ -690,46 +690,46 @@ MonoBehaviour:
   m_Name: Standalone
   m_EditorClassIdentifier: Unity.XR.OpenXR::UnityEngine.XR.OpenXR.OpenXRSettings
   features:
-  - {fileID: 7955719511809754712}
-  - {fileID: 3749684058560891894}
-  - {fileID: -6225190316245230014}
-  - {fileID: 338247811197163102}
-  - {fileID: 6154159896871808394}
-  - {fileID: 6355215111445615870}
+  - {fileID: -3057644499244944383}
   - {fileID: 4955265080331361317}
-  - {fileID: 4975113313005458708}
-  - {fileID: -1386611361718726514}
-  - {fileID: 211228275152352404}
-  - {fileID: 3321562729490824231}
-  - {fileID: 9159067365435748125}
-  - {fileID: -2096655366227598117}
-  - {fileID: 3041021813491591786}
+  - {fileID: 5230840099115781399}
+  - {fileID: -6225190316245230014}
+  - {fileID: 6355215111445615870}
   - {fileID: 913170820988134201}
-  - {fileID: -1252833982075520190}
-  - {fileID: -3460920467779572794}
-  - {fileID: 5380016584713113629}
-  - {fileID: 556725604909686422}
   - {fileID: 8633499890052217565}
-  - {fileID: -6883317455999152887}
-  - {fileID: -8742094735626997515}
-  - {fileID: -1726431357526455597}
+  - {fileID: 6154159896871808394}
+  - {fileID: -1386611361718726514}
+  - {fileID: 556725604909686422}
+  - {fileID: -3508971688878139613}
+  - {fileID: -5309700948853732158}
+  - {fileID: 211228275152352404}
+  - {fileID: 4975113313005458708}
+  - {fileID: 5380016584713113629}
+  - {fileID: -4833961488865712198}
+  - {fileID: -2096655366227598117}
+  - {fileID: 9159067365435748125}
+  - {fileID: -9153958503467562139}
+  - {fileID: -8626924750773597569}
+  - {fileID: -7232820031011387405}
   - {fileID: -6026346680217602579}
   - {fileID: -1141768479934408172}
-  - {fileID: -9153958503467562139}
-  - {fileID: 6576225603835014857}
-  - {fileID: -7232820031011387405}
-  - {fileID: -8626924750773597569}
-  - {fileID: -3057644499244944383}
-  - {fileID: -3043683004542027670}
-  - {fileID: 5781452137093087812}
   - {fileID: 3119865745057921743}
-  - {fileID: -5252283169685792347}
-  - {fileID: 5230840099115781399}
   - {fileID: 7079695607442530571}
+  - {fileID: 6576225603835014857}
+  - {fileID: -5252283169685792347}
+  - {fileID: -3043683004542027670}
+  - {fileID: -8742094735626997515}
+  - {fileID: -1726431357526455597}
+  - {fileID: 5781452137093087812}
+  - {fileID: -6883317455999152887}
+  - {fileID: -1252833982075520190}
+  - {fileID: 3749684058560891894}
+  - {fileID: 3321562729490824231}
+  - {fileID: 3041021813491591786}
+  - {fileID: 7955719511809754712}
+  - {fileID: 338247811197163102}
+  - {fileID: -3460920467779572794}
   - {fileID: 4504244493209701686}
-  - {fileID: -4833961488865712198}
-  - {fileID: -5309700948853732158}
-  - {fileID: -3508971688878139613}
   customLoaderName: 
   m_renderMode: 1
   m_latencyOptimization: 0
@@ -1289,7 +1289,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b213d3e3c7f3109449eb46a4c8ee42f0, type: 3}
   m_Name: XrPerformanceSettingsFeature Android
   m_EditorClassIdentifier: Unity.XR.OpenXR::UnityEngine.XR.OpenXR.Features.Extensions.PerformanceSettings.XrPerformanceSettingsFeature
-  m_enabled: 0
+  m_enabled: 1
   nameUi: XR Performance Settings
   version: 1.0.0
   featureIdInternal: com.unity.openxr.feature.extension.performance_settings
@@ -1824,10 +1824,10 @@ MonoBehaviour:
     m_List: 00000000i
   m_depthSubmissionMode: 0
   m_spacewarpMotionVectorTextureFormat: 0
-  m_optimizeBufferDiscards: 0
-  m_symmetricProjection: 0
-  m_optimizeMultiviewRenderRegions: 0
-  m_multiviewRenderRegionsOptimizationMode: 0
+  m_optimizeBufferDiscards: 1
+  m_symmetricProjection: 1
+  m_optimizeMultiviewRenderRegions: 1
+  m_multiviewRenderRegionsOptimizationMode: 2
   m_hasMigratedMultiviewRenderRegionSetting: 1
   m_foveatedRenderingApi: 1
   m_useOpenXRPredictedTime: 1
@@ -2083,5 +2083,5 @@ MonoBehaviour:
   targetOpenXRApiVersion: 
   required: 0
   customRuntimeLoaderName: 
-  enableSubsampledLayout: 1
+  enableSubsampledLayout: 0
   useEyeTracking: 0

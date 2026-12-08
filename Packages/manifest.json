@@ -8,7 +8,7 @@
   ],
   "dependencies": {
     "com.arloopa.unitysplats": "https://github.com/Mekkermb/UnitySplats.git#v0.1.0-quest-3-vulkan-fix",
-    "com.gsplat.lod": "https://github.com/Mekkermb/mobile-xr-3dgs.git?path=/Packages/com.gsplat.lod#v0.1.0-apk-copy",
+    "com.gsplat.lod": "https://github.com/Mekkermb/mobile-xr-3dgs.git?path=/Packages/com.gsplat.lod#v0.1.1-reduce-vertex-shader-work",
     "com.unity.collab-proxy": "2.14.0",
     "com.unity.ide.rider": "3.1.0",
     "com.unity.ide.visualstudio": "2.0.28",
