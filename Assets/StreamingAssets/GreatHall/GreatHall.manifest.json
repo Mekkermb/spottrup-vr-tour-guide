@@ -1,0 +1,35 @@
+{
+  "generatedAt": "2026-12-08T19:10:13Z",
+  "generator": {
+    "sparkLibCommit": "750812dcc15f3a7444765bf43af4942133fa3bcc",
+    "tool": "build-lod-unity",
+    "version": "0.1.0"
+  },
+  "params": {
+    "chunkSplats": 65536,
+    "coordPreset": "flip-z",
+    "lodBase": 1.75,
+    "lodMethod": "bhatt",
+    "maxSh": 0,
+    "regionSplats": 8192
+  },
+  "source": "Z:/All splats/Extracted/VID_20261130_102748_00_001_GreatHall/output/GreatHall.ply",
+  "stats": {
+    "backboneSplats": 3756,
+    "chunkCount": 105,
+    "inputSplats": 4965579,
+    "interiorNodes": 1857520,
+    "leafSplats": 4965579,
+    "maxDirectLeaves": 31,
+    "maxInteriorChildren": 267,
+    "quantization": {
+      "rotationMaxErrorDeg": 0.07912936061620712,
+      "scaleMaxRelError": 1.0,
+      "scaleMeanRelError": 0.07276580258913559
+    },
+    "totalSplats": 6823099,
+    "treeDepth": 990,
+    "uscTotalBytes": 218339168,
+    "usstBytes": 74302544
+  }
+}
