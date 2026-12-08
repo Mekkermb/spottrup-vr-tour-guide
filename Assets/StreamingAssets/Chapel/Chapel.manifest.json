@@ -1,0 +1,35 @@
+{
+  "generatedAt": "2026-12-08T17:42:22Z",
+  "generator": {
+    "sparkLibCommit": "750812dcc15f3a7444765bf43af4942133fa3bcc",
+    "tool": "build-lod-unity",
+    "version": "0.1.0"
+  },
+  "params": {
+    "chunkSplats": 65536,
+    "coordPreset": "flip-z",
+    "lodBase": 1.75,
+    "lodMethod": "bhatt",
+    "maxSh": 0,
+    "regionSplats": 8192
+  },
+  "source": "Z:/All splats/Extracted/VID_20181002_031306_00_013_Chapel/output/Chapel.ply",
+  "stats": {
+    "backboneSplats": 27793,
+    "chunkCount": 98,
+    "inputSplats": 4807429,
+    "interiorNodes": 1567413,
+    "leafSplats": 4807429,
+    "maxDirectLeaves": 178,
+    "maxInteriorChildren": 5872,
+    "quantization": {
+      "rotationMaxErrorDeg": 0.07912936061620712,
+      "scaleMaxRelError": 1.0,
+      "scaleMeanRelError": 0.19652466918085623
+    },
+    "totalSplats": 6374842,
+    "treeDepth": 11113,
+    "uscTotalBytes": 203994944,
+    "usstBytes": 62698152
+  }
+}
