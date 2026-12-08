@@ -1,0 +1,35 @@
+{
+  "generatedAt": "2026-12-08T16:32:17Z",
+  "generator": {
+    "sparkLibCommit": "750812dcc15f3a7444765bf43af4942133fa3bcc",
+    "tool": "build-lod-unity",
+    "version": "0.1.0"
+  },
+  "params": {
+    "chunkSplats": 65536,
+    "coordPreset": "flip-z",
+    "lodBase": 1.75,
+    "lodMethod": "bhatt",
+    "maxSh": 0,
+    "regionSplats": 8192
+  },
+  "source": "Z:/All splats/Extracted/VID_20261130_112058_00_011/output/Bridge.ply",
+  "stats": {
+    "backboneSplats": 4304,
+    "chunkCount": 106,
+    "inputSplats": 4992419,
+    "interiorNodes": 1889447,
+    "leafSplats": 4992419,
+    "maxDirectLeaves": 22,
+    "maxInteriorChildren": 16,
+    "quantization": {
+      "rotationMaxErrorDeg": 0.07912936061620712,
+      "scaleMaxRelError": 1.0,
+      "scaleMeanRelError": 0.023718496891350672
+    },
+    "totalSplats": 6881866,
+    "treeDepth": 279,
+    "uscTotalBytes": 220219712,
+    "usstBytes": 75579640
+  }
+}
