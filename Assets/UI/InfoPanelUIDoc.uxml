@@ -1,0 +1,11 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement name="root" style="flex-grow: 1;">
+        <ui:VisualElement name="background" style="flex-grow: 1; background-color: rgba(45, 55, 152, 0.871); opacity: 1;">
+            <ui:ScrollView name="contentScrollView" style="opacity: 1; display: flex; visibility: visible; overflow: visible;">
+                <ui:Label text="Title" name="title" style="font-size: 17px; color: rgb(255, 255, 255); opacity: 1; align-self: center;"/>
+                <ui:Image name="image" style="align-self: center;"/>
+                <ui:Label text="Content" name="content" style="align-self: center; color: rgb(255, 255, 255); font-size: 9px; white-space: normal;"/>
+            </ui:ScrollView>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
