@@ -309,21 +309,89 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3310349525617137308, guid: 3e12d09508586ec4d96ce31fdd727fb7, type: 3}
+      propertyPath: InitialModule.startSize.maxCurve.m_Curve.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3310349525617137308, guid: 3e12d09508586ec4d96ce31fdd727fb7, type: 3}
+      propertyPath: InitialModule.startSize.maxCurve.m_Curve.Array.data[1].time
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3310349525617137308, guid: 3e12d09508586ec4d96ce31fdd727fb7, type: 3}
+      propertyPath: InitialModule.startSize.maxCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3310349525617137308, guid: 3e12d09508586ec4d96ce31fdd727fb7, type: 3}
+      propertyPath: InitialModule.startSize.maxCurve.m_Curve.Array.data[1].value
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3310349525617137308, guid: 3e12d09508586ec4d96ce31fdd727fb7, type: 3}
+      propertyPath: InitialModule.startSize.maxCurve.m_Curve.Array.data[0].inWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 3310349525617137308, guid: 3e12d09508586ec4d96ce31fdd727fb7, type: 3}
+      propertyPath: InitialModule.startSize.maxCurve.m_Curve.Array.data[1].inWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 3310349525617137308, guid: 3e12d09508586ec4d96ce31fdd727fb7, type: 3}
+      propertyPath: InitialModule.startSize.maxCurve.m_Curve.Array.data[0].outWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 3310349525617137308, guid: 3e12d09508586ec4d96ce31fdd727fb7, type: 3}
+      propertyPath: InitialModule.startSize.maxCurve.m_Curve.Array.data[1].outWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
     - target: {fileID: 3452665670502783850, guid: 3e12d09508586ec4d96ce31fdd727fb7, type: 3}
       propertyPath: m_Name
       value: Info Orb
+      objectReference: {fileID: 0}
+    - target: {fileID: 3738275070347442737, guid: 3e12d09508586ec4d96ce31fdd727fb7, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4425874919157869244, guid: 3e12d09508586ec4d96ce31fdd727fb7, type: 3}
       propertyPath: m_InteractionManager
       value: 
       objectReference: {fileID: 44116512}
+    - target: {fileID: 4959181840920018283, guid: 3e12d09508586ec4d96ce31fdd727fb7, type: 3}
+      propertyPath: InitialModule.startSize.maxCurve.m_Curve.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4959181840920018283, guid: 3e12d09508586ec4d96ce31fdd727fb7, type: 3}
+      propertyPath: InitialModule.startSize.maxCurve.m_Curve.Array.data[1].time
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4959181840920018283, guid: 3e12d09508586ec4d96ce31fdd727fb7, type: 3}
+      propertyPath: InitialModule.startSize.maxCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4959181840920018283, guid: 3e12d09508586ec4d96ce31fdd727fb7, type: 3}
+      propertyPath: InitialModule.startSize.maxCurve.m_Curve.Array.data[1].value
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4959181840920018283, guid: 3e12d09508586ec4d96ce31fdd727fb7, type: 3}
+      propertyPath: InitialModule.startSize.maxCurve.m_Curve.Array.data[0].inWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 4959181840920018283, guid: 3e12d09508586ec4d96ce31fdd727fb7, type: 3}
+      propertyPath: InitialModule.startSize.maxCurve.m_Curve.Array.data[1].inWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 4959181840920018283, guid: 3e12d09508586ec4d96ce31fdd727fb7, type: 3}
+      propertyPath: InitialModule.startSize.maxCurve.m_Curve.Array.data[0].outWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 4959181840920018283, guid: 3e12d09508586ec4d96ce31fdd727fb7, type: 3}
+      propertyPath: InitialModule.startSize.maxCurve.m_Curve.Array.data[1].outWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
     - target: {fileID: 5694619590329769348, guid: 3e12d09508586ec4d96ce31fdd727fb7, type: 3}
       propertyPath: m_InteractionManager
       value: 
       objectReference: {fileID: 44116512}
     - target: {fileID: 8930480379618331398, guid: 3e12d09508586ec4d96ce31fdd727fb7, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.088
+      value: -0.257
       objectReference: {fileID: 0}
     - target: {fileID: 8930480379618331398, guid: 3e12d09508586ec4d96ce31fdd727fb7, type: 3}
       propertyPath: m_LocalPosition.y
@@ -331,7 +399,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8930480379618331398, guid: 3e12d09508586ec4d96ce31fdd727fb7, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 2.037
+      value: 2.183
       objectReference: {fileID: 0}
     - target: {fileID: 8930480379618331398, guid: 3e12d09508586ec4d96ce31fdd727fb7, type: 3}
       propertyPath: m_LocalRotation.w
@@ -386,10 +454,6 @@ PrefabInstance:
       propertyPath: m_TeleportationProvider
       value: 
       objectReference: {fileID: 2096759922}
-    - target: {fileID: 1517224091977208927, guid: 618deb9902c608c4e91ccba7d1746890, type: 3}
-      propertyPath: m_InteractionLayers.m_Bits
-      value: 2
-      objectReference: {fileID: 0}
     - target: {fileID: 2155760079691001652, guid: 618deb9902c608c4e91ccba7d1746890, type: 3}
       propertyPath: m_Enabled
       value: 1
@@ -551,6 +615,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: UIEventSystem
       objectReference: {fileID: 0}
+    - target: {fileID: 8414046717285025156, guid: dbe2b2907e9e4914681b7e9428d4d1be, type: 3}
+      propertyPath: m_LeftClickAction
+      value: 
+      objectReference: {fileID: -6726121912034089051, guid: 052faaac586de48259a63d0c4782560b, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -564,6 +632,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1107395040701300552, guid: ccfcf2df502ec9b4b98f8e1b64f59f5c, type: 3}
+      propertyPath: m_ClickUIOnDown
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1107395040701300552, guid: ccfcf2df502ec9b4b98f8e1b64f59f5c, type: 3}
+      propertyPath: m_InteractionManager
+      value: 
+      objectReference: {fileID: 44116512}
+    - target: {fileID: 1107395040701300552, guid: ccfcf2df502ec9b4b98f8e1b64f59f5c, type: 3}
+      propertyPath: m_DebugVisualizationsEnabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3301937004091766782, guid: ccfcf2df502ec9b4b98f8e1b64f59f5c, type: 3}
       propertyPath: m_InteractionManager
       value: 
