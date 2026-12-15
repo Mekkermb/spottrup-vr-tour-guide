@@ -6,8 +6,20 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
-    guid: 99c9720ab356a0642a771bea13969a05
+    path: Assets/Scenes/Rooms/Bridge.unity
+    guid: b768594d8c771c043845a6e096c5190a
+  - enabled: 1
+    path: Assets/Scenes/Rooms/Gaard.unity
+    guid: 6a5ed076cb89faf4db22ea2f2a1c67e0
+  - enabled: 1
+    path: Assets/Scenes/Rooms/GreatHall.unity
+    guid: 5de3118b72a935b478b345ff008b1c30
+  - enabled: 1
+    path: Assets/Scenes/Rooms/AudienceHall.unity
+    guid: 31c3cd8a2a941634dbcef9653c110760
+  - enabled: 1
+    path: Assets/Scenes/Rooms/Chapel.unity
+    guid: 9936dc1bb1f5d6f4fb94fce277d86057
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
     com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: 3dc45a90f70a44849badf78534a59d63, type: 2}
