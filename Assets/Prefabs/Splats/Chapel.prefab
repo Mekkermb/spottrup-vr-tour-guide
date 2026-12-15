@@ -77,8 +77,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: GsplatLod::GsplatLod.LodStreamingDriver
   UsstPath: Chapel/Chapel.usst
-  Config: {fileID: 0}
-  SplatShader: {fileID: 0}
+  Config: {fileID: 11400000, guid: 4d78521c156cd1f479c06963cd2fe983, type: 2}
+  SplatShader: {fileID: 4800000, guid: 5757546e677e6e6448673720186ae2cc, type: 3}
   PrecomputeShader: {fileID: 0}
   GammaToLinear: 1
 --- !u!1 &3692047555221582829
