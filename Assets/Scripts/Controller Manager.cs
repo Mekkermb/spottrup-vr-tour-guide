@@ -1,25 +1,28 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.XR.Interaction.Toolkit;
 using UnityEngine.XR.Interaction.Toolkit.Interactors;
+using UnityEngine.XR.Interaction.Toolkit.Interactors.Visuals;
 
 /// <summary>
-/// Component which manages the teleportation interactor's activation state
+/// Component which manages the interactors' visibility 
 /// </summary>
 public class ControllerManager : MonoBehaviour
 {
-    
+    [SerializeField]
     [Tooltip("The teleportation interactor to activate/deactivate")]
     //<summary>
     // The teleportation interactor to manage
     //</summary>
-    public XRRayInteractor teleportInteractor;
+    private XRRayInteractor _teleportInteractor;
 
-    
+    [SerializeField]
     [Tooltip("The input action for teleportation")]
-    ///<summary>
+    //<summary>
     // The input action for teleportation
     //</summary>
-    public InputActionReference teleportAction;
+    private InputActionReference _teleportAction;
+
 
 
     //<summary>
@@ -29,33 +32,35 @@ public class ControllerManager : MonoBehaviour
 
 
     // <summary>
-    // Subscribes to the teleport action events and deactivates the teleport interactor on enable
+    // Subcscribes to relevant events for change in interactor visibility and sets up their initial state
     // </summary>
     public void OnEnable()
     {
-        if (teleportInteractor != null)
+        if (_teleportInteractor != null)
         {
-            teleportInteractor.gameObject.SetActive(false);
+            _teleportInteractor.gameObject.SetActive(false);
         }
 
-        if (teleportAction != null)
+        if (_teleportAction != null)
         {
-            teleportAction.action.performed += OnTeleportPressed;
-            teleportAction.action.canceled += OnTeleportCanceled;
+            _teleportAction.action.performed += OnTeleportPressed;
+            _teleportAction.action.canceled += OnTeleportCanceled;
         }
+
     }
 
 
     // <summary>
-    // Unsubscribes from the teleport action events on disable
+    // Unsubscribes from events to avoid null reference exceptions when the object is disabled
     // </summary>
     public void OnDisable()
     {
-        if (teleportAction != null)
+        if (_teleportAction != null)
         {
-            teleportAction.action.performed -= OnTeleportPressed;
-            teleportAction.action.canceled -= OnTeleportCanceled;
+            _teleportAction.action.performed -= OnTeleportPressed;
+            _teleportAction.action.canceled -= OnTeleportCanceled;
         }
+
     }
 
 
@@ -66,9 +71,9 @@ public class ControllerManager : MonoBehaviour
     {
         delayedTeleportCancel = false;
 
-        if (teleportInteractor != null)
+        if (_teleportInteractor != null)
         {
-            teleportInteractor.gameObject.SetActive(true);
+            _teleportInteractor.gameObject.SetActive(true);
         }
     }
 
@@ -88,7 +93,9 @@ public class ControllerManager : MonoBehaviour
     {
         if (delayedTeleportCancel == true)
         {
-            teleportInteractor.gameObject.SetActive(false);
+            _teleportInteractor.gameObject.SetActive(false);
         }
     }
+
+
 }

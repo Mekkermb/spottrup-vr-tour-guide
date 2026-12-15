@@ -5,7 +5,7 @@ public class InfoPanelContent : ScriptableObject
 {
     public string title;
 
-    public Texture2D image;
+    public Sprite image;
     public string content;
 
 

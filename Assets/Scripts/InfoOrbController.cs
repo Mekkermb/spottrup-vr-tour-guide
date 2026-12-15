@@ -7,14 +7,18 @@ using UnityEngine.XR.Interaction.Toolkit.Interactors;
 
 public class InfoOrbController : MonoBehaviour
 {
-    [SerializeField] PanelRenderer _infoPanel;
+    [SerializeField] Canvas _infoPanel;
 
     [SerializeField] XRSimpleInteractable _orbInteractible;
 
-    
+    [SerializeField] AudioSource _audioSource;
+
+    [SerializeField] AudioClip _orbInteractionSound;
 
 
-    
+
+
+
 
     public void OnEnable()
     {   
@@ -34,6 +38,11 @@ public class InfoOrbController : MonoBehaviour
     {
         _orbInteractible.gameObject.SetActive(false);
         _infoPanel.gameObject.SetActive(true);
+
+        if (_audioSource != null && _orbInteractionSound != null)
+        {
+            _audioSource.PlayOneShot(_orbInteractionSound);
+        }
 
     }
 

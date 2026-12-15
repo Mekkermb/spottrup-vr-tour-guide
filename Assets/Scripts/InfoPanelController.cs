@@ -1,28 +1,22 @@
+using TMPro;
 using UnityEngine;
-using UnityEngine.UIElements;
+using UnityEngine.UI;
 
 public class InfoPanelController : MonoBehaviour
 {
 
-    [SerializeField] PanelRenderer _infoPanel;
+    [SerializeField] TextMeshProUGUI _titleObject;
+    [SerializeField] Image _imageObject;
+    [SerializeField] TextMeshProUGUI _contentObject;
     [SerializeField] InfoPanelContent _infoPanelContent;
+
+
 
 
     public void OnEnable()
     {
-        _infoPanel.RegisterUIReloadCallback(OnUIReload);
-    }
-
-    public void OnDisable()
-    {
-        _infoPanel.UnregisterUIReloadCallback(OnUIReload);
-    }
-
-    void OnUIReload(PanelRenderer renderer, VisualElement rootElement, int version)
-    {
-        rootElement.Q<Label>("title").text = _infoPanelContent.title;
-        rootElement.Q<Image>("image").image = _infoPanelContent.image;
-        rootElement.Q<Label>("content").text = _infoPanelContent.content;
-
+        _titleObject.text = _infoPanelContent.title;
+        _imageObject.sprite= _infoPanelContent.image;
+        _contentObject.text = _infoPanelContent.content;
     }
 }
