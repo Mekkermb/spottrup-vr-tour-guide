@@ -716,7 +716,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3013784223681028500, guid: 0a35292705bc39547866a1fe264296be, type: 3}
       propertyPath: _sceneToLoad
-      value: 1
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 4594426236889825239, guid: 0a35292705bc39547866a1fe264296be, type: 3}
       propertyPath: m_Pivot.x
