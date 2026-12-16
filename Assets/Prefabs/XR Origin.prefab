@@ -125,8 +125,8 @@ Camera:
   m_GameObject: {fileID: 1082897124011954234}
   m_Enabled: 1
   serializedVersion: 2
-  m_ClearFlags: 1
-  m_BackGroundColor: {r: 0.19215687, g: 0.3019608, b: 0.4745098, a: 0}
+  m_ClearFlags: 2
+  m_BackGroundColor: {r: 0, g: 0, b: 0, a: 0}
   m_projectionMatrixMode: 1
   m_GateFitMode: 2
   m_FOVAxisMode: 0
@@ -1906,7 +1906,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ControllerManager
   _teleportInteractor: {fileID: 3437044606225240464}
   _teleportAction: {fileID: -85932060276060474, guid: 052faaac586de48259a63d0c4782560b, type: 3}
-  _nearFarInteractor: {fileID: 7084480983177347273}
 --- !u!1 &6739019370982324359
 GameObject:
   m_ObjectHideFlags: 0
@@ -2381,7 +2380,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.Interactors.NearFarInteractor
   m_InteractionManager: {fileID: 0}
   m_InteractionLayers:
-    m_Bits: 4294967295
+    m_Bits: 8
   m_Handedness: 2
   m_AttachTransform: {fileID: 0}
   m_KeepSelectedTargetValid: 1
