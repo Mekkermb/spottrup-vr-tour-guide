@@ -220,6 +220,23 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0a35292705bc39547866a1fe264296be, type: 3}
+--- !u!1 &314907673 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 47110246991868081, guid: ed69e08924255fb40b80f8cb1c2166bd, type: 3}
+  m_PrefabInstance: {fileID: 690995900}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &314907675
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 314907673}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 032fcdde5f5413c46ae79242de373312, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SplatPreviewController
 --- !u!1001 &426074881
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -389,7 +406,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 47110246991868081, guid: ed69e08924255fb40b80f8cb1c2166bd, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 314907675}
   m_SourcePrefab: {fileID: 100100000, guid: ed69e08924255fb40b80f8cb1c2166bd, type: 3}
 --- !u!1001 &821895410
 PrefabInstance:
@@ -469,7 +489,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3708099114670791255, guid: 3e12d09508586ec4d96ce31fdd727fb7, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -0.00035814097
+      value: -0.00028511902
       objectReference: {fileID: 0}
     - target: {fileID: 4842653608605667725, guid: 3e12d09508586ec4d96ce31fdd727fb7, type: 3}
       propertyPath: m_AnchorMax.y
