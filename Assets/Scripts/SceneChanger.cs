@@ -1,17 +1,18 @@
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
+using System.Text.RegularExpressions;
 
 // <summary>
 // Enums representing each room in the castle
 // </summary>
 public enum SceneName
 {
-    AudienceHall,
-    Bridge,
-    Chapel,
-    Gaard,
-    GreatHall
+    Audienssalen,
+    Broen,
+    TroensRum,
+    Gaarden,
+    StorSalen
 }
 
 // <summary>
@@ -47,7 +48,9 @@ public class SceneChanger : MonoBehaviour
     void OnEnable()
     {
         _sceneChangeButton.onClick.AddListener(LoadScene);
-        _panelText.text = "Go to\n" + _sceneToLoad.ToString();
+
+        // Regex is used to convert camel case scene names to a normal string with spaces
+        _panelText.text = "Gaa til\n" + Regex.Replace(_sceneToLoad.ToString(), "(?!^)([A-Z])", " $1");
 
 
         // Set the world camera for the canvas to the main camera. Avoids us having to set it manually in the inspector for each canvas to avoid rendering issues of UI elements.
