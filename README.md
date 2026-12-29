@@ -15,7 +15,11 @@ The castle has narrow hallways and steep spiral staircases, and the building is 
 
 This is a student prototype from VIA University College, autumn 2026. The information panels only have placeholder text. Read [how it was made](https://madsbisgaard.com/blog/articles/semester-project-3/spottrup-borg-vr-tour-gaussian-splatting) on the blog.
 
-## Run it
+## Try it
+
+Download the APK from [Releases](https://github.com/Mekkermb/spottrup-vr-tour-guide/releases/latest) and follow the install steps there. You don't need Unity, only a Meta Quest 3 in developer mode.
+
+## Build it yourself
 
 You need:
 
@@ -50,7 +54,7 @@ $env:GIT_LFS_SKIP_SMUDGE = 1
 | `Assets/Scripts` | Teleporting, info orbs, room panels and the GPU boost |
 | `Assets/GsplatLod` | LOD settings, including the ones for Quest 3 |
 | `Assets/StreamingAssets` | The splats, converted to LOD |
-| `Assets/SplatPreviews` | The splats before they were converted, only used in the editor |
+| `Assets/SplatPreviews` | Smaller versions of the splats, used to show the rooms in the Unity editor |
 
 ## Built with
 
