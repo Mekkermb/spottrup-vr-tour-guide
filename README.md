@@ -27,7 +27,7 @@ You need:
 
    ```sh
    git lfs install
-   git clone https://github.com/Mekkermb/spttrup-vr-tour-guide.git
+   git clone https://github.com/Mekkermb/spottrup-vr-tour-guide.git
    ```
 
 2. Open the folder in Unity. The packages are downloaded automatically.
